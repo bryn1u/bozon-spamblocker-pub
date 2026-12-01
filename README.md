@@ -4,9 +4,17 @@
 
 Głównym modułem jest **Spam Blocker**. Korzysta z codziennie aktualizowanej bazy numerów zgłaszanych jako telemarketing, oferty handlowe i inne niechciane połączenia. Ty wybierasz, które kategorie blokować, a pojedyncze numery możesz zablokować albo przepuścić ręcznie.
 
+<p align="center">
+  <img src="screenshots/bozon-ciemny.png" width="240" alt="Ekran główny Bozon, motyw Ciemny">
+  <img src="screenshots/spam-blocker-cyber.png" width="240" alt="Spam Blocker, motyw Cyber">
+  <img src="screenshots/cyberostrzezenia-jasny.png" width="240" alt="Cyberostrzeżenia, motyw Jasny">
+</p>
+
 ## Pobierz
 
-**[Bozon 0.28.4 (71) – plik .ipa, 9,9 MB](https://github.com/bryn1u/bozon-spamblocker-pub/raw/main/release/Bozon-0.28.4-71.ipa)**
+**[Bozon 0.28.4 (71) – wydanie na GitHubie](https://github.com/bryn1u/bozon-spamblocker-pub/releases/latest)** z plikiem `.ipa` i zrzutami ekranu
+
+Bezpośredni link do pliku: [Bozon-0.28.4-71.ipa](https://github.com/bryn1u/bozon-spamblocker-pub/raw/main/release/Bozon-0.28.4-71.ipa) (9,9 MB)
 
 SHA-256: `01872869c3c321a6deff84b2dc990d1c0ea12ef5b7647a38dace51d43efd33ce`
 
@@ -44,11 +52,33 @@ Prywatna lista nadawców, których wiadomości trafiają do folderu z odfiltrowa
 - Ekran główny z widżetami modułów. Kolejność i zawartość zmienisz w „Edytuj”.
 - Siedem języków: polski, angielski, ukraiński, włoski, niemiecki, francuski i hindi.
 
+## Zrzuty ekranu
+
+Ekran Bozon i Spam Blocker pokazują dane przykładowe (oznaczenie DEMO). Pozostałe ekrany pokazują prawdziwe wpisy pobrane z serwera 1 grudnia 2026 r.
+
+| Bozon | Spam Blocker | Cyberostrzeżenia |
+|:---:|:---:|:---:|
+| <img src="screenshots/bozon-jasny.png" width="230" alt="Bozon, motyw Jasny"> | <img src="screenshots/spam-blocker-jasny.png" width="230" alt="Spam Blocker, motyw Jasny"> | <img src="screenshots/cyberostrzezenia-jasny.png" width="230" alt="Cyberostrzeżenia, motyw Jasny"> |
+| <img src="screenshots/bozon-ciemny.png" width="230" alt="Bozon, motyw Ciemny"> | <img src="screenshots/spam-blocker-ciemny.png" width="230" alt="Spam Blocker, motyw Ciemny"> | <img src="screenshots/cyberostrzezenia-ciemny.png" width="230" alt="Cyberostrzeżenia, motyw Ciemny"> |
+| <img src="screenshots/bozon-cyber.png" width="230" alt="Bozon, motyw Cyber"> | <img src="screenshots/spam-blocker-cyber.png" width="230" alt="Spam Blocker, motyw Cyber"> | <img src="screenshots/cyberostrzezenia-cyber.png" width="230" alt="Cyberostrzeżenia, motyw Cyber"> |
+
+| Ostrzeżenie | Zmiany w prawie | Akt prawny |
+|:---:|:---:|:---:|
+| <img src="screenshots/ostrzezenie-szczegoly-ciemny.png" width="230" alt="Szczegóły cyberostrzeżenia"> | <img src="screenshots/prawo-cyber.png" width="230" alt="Zmiany w prawie"> | <img src="screenshots/prawo-szczegoly-jasny.png" width="230" alt="Szczegóły aktu prawnego"> |
+
+| Wycofane produkty | Komunikat o produkcie | Wygląd |
+|:---:|:---:|:---:|
+| <img src="screenshots/produkty-jasny.png" width="230" alt="Wycofane produkty"> | <img src="screenshots/produkt-szczegoly-ciemny.png" width="230" alt="Szczegóły komunikatu o produkcie"> | <img src="screenshots/wyglad-cyber.png" width="230" alt="Wybór motywu"> |
+
+| Zgłoś numer | Edycja ekranu Bozon |
+|:---:|:---:|
+| <img src="screenshots/zglos-numer-jasny.png" width="230" alt="Formularz zgłoszenia numeru"> | <img src="screenshots/edycja-pulpitu-ciemny.png" width="230" alt="Edycja widżetów na ekranie Bozon"> |
+
 ## Instalacja
 
 Plik `.ipa` trzeba podpisać własnym Apple ID. Wystarczy bezpłatne konto Apple. Najprościej zrobić to programem **Sideloadly** (Windows i macOS) albo **AltStore**.
 
-1. Pobierz plik [Bozon-0.28.4-71.ipa](https://github.com/bryn1u/bozon-spamblocker-pub/raw/main/release/Bozon-0.28.4-71.ipa).
+1. Pobierz plik `Bozon-0.28.4-71.ipa` z [wydania](https://github.com/bryn1u/bozon-spamblocker-pub/releases/latest).
 2. Podłącz iPhone'a kablem do komputera i odblokuj go.
 3. W Sideloadly albo AltStore wybierz plik `.ipa`, zaloguj się swoim Apple ID i zainstaluj aplikację.
 4. Na iPhonie włącz **Tryb dewelopera** (Ustawienia → Prywatność i ochrona → Tryb dewelopera) i uruchom telefon ponownie, jeśli iOS o to poprosi.
@@ -94,7 +124,7 @@ Wyszukiwarka numerów, komentarze i Cyberostrzeżenia są też na stronie **[blo
 
 **Bozon** is an iPhone app that blocks unwanted calls and text messages in Poland. You choose which categories to block (telemarketing, offers, banks, couriers, unassigned), add your own numbers and exceptions, and filter SMS senders. It also shows CERT Polska cyber alerts, new Polish laws and product recalls. Themes: Light, Dark and Cyber. Languages: Polish, English, Ukrainian, Italian, German, French and Hindi.
 
-Requires iOS 27 or later. Download [Bozon-0.28.4-71.ipa](https://github.com/bryn1u/bozon-spamblocker-pub/raw/main/release/Bozon-0.28.4-71.ipa) and install it with your own Apple ID using Sideloadly or AltStore (with a free Apple ID the app has to be reinstalled every 7 days). Then enable blocking in Settings → Apps → Phone → Call Blocking & Identification → Spam Blocker.
+Requires iOS 27 or later. Download `Bozon-0.28.4-71.ipa` from the [latest release](https://github.com/bryn1u/bozon-spamblocker-pub/releases/latest) and install it with your own Apple ID using Sideloadly or AltStore (with a free Apple ID the app has to be reinstalled every 7 days). Then enable blocking in Settings → Apps → Phone → Call Blocking & Identification → Spam Blocker.
 
 ---
 
